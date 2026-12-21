@@ -1,0 +1,14 @@
+.env
+.venv
+venv
+__pycache__
+.pytest_cache
+.git
+*.db
+*.sqlite3
+storage/uploads/*
+storage/processed/*
+storage/crops/*
+storage/reports/*
+models/*.pt
+models/*.onnx

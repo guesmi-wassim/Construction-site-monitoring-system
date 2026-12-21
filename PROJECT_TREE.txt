@@ -1,0 +1,62 @@
+construction-site-monitoring/
+├── app/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── config.py
+│   ├── database.py
+│   ├── models.py
+│   ├── schemas.py
+│   ├── routers/
+│   │   ├── __init__.py
+│   │   ├── sites.py
+│   │   ├── zones.py
+│   │   ├── media.py
+│   │   ├── analysis.py
+│   │   ├── activity.py
+│   │   └── reports.py
+│   └── services/
+│       ├── __init__.py
+│       ├── activity.py
+│       ├── detector.py
+│       ├── files.py
+│       ├── geometry.py
+│       ├── pipeline.py
+│       ├── reporting.py
+│       └── vlm.py
+├── alembic/
+│   ├── env.py
+│   ├── script.py.mako
+│   └── versions/
+│       └── 0001_initial_initial_schema.py
+├── docs/
+│   ├── architecture.md
+│   ├── activity-classification.md
+│   ├── models.md
+│   ├── limitations.md
+│   └── troubleshooting.md
+├── models/
+│   └── README.md
+├── scripts/
+│   ├── train_yolo.py
+│   └── evaluate_yolo.py
+├── storage/
+│   ├── uploads/.gitkeep
+│   ├── processed/.gitkeep
+│   ├── crops/.gitkeep
+│   └── reports/.gitkeep
+├── tests/
+│   ├── test_activity.py
+│   ├── test_geometry.py
+│   ├── test_schemas.py
+│   ├── test_pipeline_image.py
+│   └── test_pipeline_video.py
+├── .dockerignore
+├── .env.example
+├── .gitignore
+├── alembic.ini
+├── docker-compose.yml
+├── Dockerfile
+├── pytest.ini
+├── requirements.txt
+├── README.md
+└── PROJECT_TREE.txt

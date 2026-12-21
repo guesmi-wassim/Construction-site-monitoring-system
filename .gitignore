@@ -1,0 +1,72 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.db
+*.sqlite3
+storage/uploads/*
+storage/processed/*
+storage/crops/*
+storage/reports/*
+!storage/uploads/.gitkeep
+!storage/processed/.gitkeep
+!storage/crops/.gitkeep
+!storage/reports/.gitkeep
+models/*.pt
+models/*.onnx
+.DS_Store
+# Environnement & secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Tests & couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Base de données locale SQLite (mode WAL inclus)
+construction.db
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Stockage local (uploads, crops, vidéos annotées, rapports JSON)
+storage/
+
+# Poids ML / YOLO et sorties d'entraînement Ultralytics
+*.pt
+*.pth
+*.onnx
+*.engine
+models/*.pt
+runs/
+!models/README.md
+
+# IDE & système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
